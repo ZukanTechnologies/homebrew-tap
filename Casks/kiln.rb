@@ -1,6 +1,6 @@
 cask "kiln" do
-  version "1.0.0-beta.4"
-  sha256 "664bbde5bab5d9f86c22b7e00a04fb9e2a20d4d3ef35a8388d5f91fb1f81ba50"
+  version "1.0.0-beta.5"
+  sha256 "f85e8a0b0dc5bef8376bcb9dfbebf3b0bb0ae1b0f5cd0327dc29401414799bba"
 
   url "https://runwithkiln.com/api/v1/releases/download/v#{version}"
   name "Kiln"
